@@ -1,6 +1,6 @@
 Több felhasználót is létrehozhatunk eltérő jogosultságokkal, így mindenki ahhoz férhet hozzá, ami a feladatkörébe tartozik.
 
-*Megjegyzés: nincs kifejezett admin felhasználó vagy "super user", így akár több felhasználó is rendelkezhet "tejhatalommal". Így ha egy frissítés új jogosultságot vezet be, azt manuálisan létre kell hozni az adatbázisban, majd hozzá kell rendelni a kívánt felhasználóhoz.*
+*Megjegyzés: nincs kifejezett admin felhasználó vagy "super user", így akár több felhasználó is rendelkezhet "teljhatalommal". Így ha egy frissítés új jogosultságot vezet be, azt manuálisan létre kell hozni az adatbázisban, majd hozzá kell rendelni a kívánt felhasználóhoz.*
 
 Jogosultságok:
 - Programok újratöltése
