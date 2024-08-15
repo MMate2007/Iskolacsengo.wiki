@@ -9,6 +9,7 @@ A program Raspberry Pi-re van tervezve, de megfelelő körülmények között m�
 4. A program leállításhoz adjuk ki a `sudo systemctl stop iskolacsengo.service` parancsot!
 
 # Frissítés
-A program egyelőre nem támogatja az automatikus frissítéseket. Frissítés előtt győződjünk meg arról, hogy az adatbázis szerkezete nem változott, ellenkező esetben eszközöljük a változtatásokat! Csengetés közben ne frissítsünk.
-Ha mindezeket ellenőriztük, akkor adjuk ki a `git pull` parancsot!
-Ha mindent beállítottunk, akkor mehet a `sudo systemctl restart iskolacsengo.service` parancs, ami újraindítja a programot, így az új verzió indul el.
+1. Ha frissíteni szeretnénk a programot, akkor nyissuk meg a terminált! 
+2. Állítsuk le a programot (ha telepítéskor az ajánlott utasításokat követtük, akkor `sudo systemctl stop iskolacsengo.service`)!
+3. Futtassuk az *updatehelper.py* programot, adjuk meg paraméterként a saját felhasználónevünket (`python updatehelper.py admin`, ahol *admin* a felhasználónevünk)! Ez letölti a frissítéseket és áthozza az adatokat a korábbi verzióból az újba. Az új jogosultságokat a korábban megadott felhasználó kapja meg.
+4. Ezután indítsuk el a csengő programját (ha telepítéskor az ajánlott lépéseket követtük, akkor `sudo systemctl start iskolacsengo.service`)!
