@@ -11,7 +11,7 @@ Négy eseményt adhatunk hozzá egy csengetési rendhez:
 - fizikai csengetést,
 - zenei blokkot.
 
-Ha a tanóra lehetőséget választjuk, akkor a tanóra kezdetét és végét megadva hozzá is adtuk a csengetési rendhez az eseményt. A rendszer a beállítások alapján (ezeket a *Beállítások* oldalon szerkeszthetjük) meghatározza, hogy mikor milyen hangot kell bejátszani. Ha adtunk meg figyelmeztető csengetési időt a beállításokban (például egy csengetés az óra vége előtt 5 perccel), akkor azt a rendszer automatikusan betölti.
+Ha a tanóra lehetőséget választjuk, akkor a tanóra kezdetét és végét megadva hozzá is adtuk a csengetési rendhez az eseményt. A rendszer a beállítások alapján (ezeket a *Beállítások* oldalon szerkeszthetjük) meghatározza, hogy mikor milyen hangot, és/vagy fizikai csengetést kell bejátszani. Ha adtunk meg figyelmeztető csengetési időt a beállításokban (például egy csengetés az óra vége előtt 5 perccel), akkor azt a rendszer automatikusan betölti.
 
 Ha a csengetés lehetőséget választjuk, akkor meg kell adni, hogy mikor és mit kell bejátszani. A legördülő menüben a feltöltött csengőhangok jelennek meg. Új csengőhang feltöltésére a *Fájlok* oldalon van lehetőség. **Csak a csengőhang típusú fájlok jelennek meg a legördülő menüben!**
 
