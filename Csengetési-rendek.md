@@ -36,3 +36,6 @@ Ha egy napra már korábban be lett állítva csengetési rend és mi most újat
 Ha a mai napot módosítjuk, akkor a kezdőoldalon kattintsunk az *Újratöltés* gombra, így a módosítások is betöltésre kerülnek!
 ## Egyedi hangok beállítása
 Ha szeretnénk, hogy egy napon ne a csengetési rendbe vagy a beállításokba foglalt hang szólaljon meg, akkor az adott nap mellett az *Egyedi hangok beállítása* gombra kattintva módosíthatjuk az alapértelmezett beállítást. Ha ez a gomb kék hátterű, akkor az azt jelzi, hogy arra a napra már van beállítva egyedi hang.
+## Zenék beállítása
+Ha az adott naphoz rendelt csengetési rend tartalmaz zenei blokkot, akkor a *Zene beállítása* gomb aktívvá válik. Erre kattintva beállíthatunk zenéket az adott napra, az adott zenei blokkokhoz. Ha a megadott zenék hosszabbak, mint az időkeret, akkor a blokk vége előtt a rendszer automatikusan lekeveri a zenéket. A lekeverési időt a beállításokban módosíthatjuk. (A lekeverési idő alatt az az idő értendő, ami alatt a zene folyamatosan a csendig halkul.)
+Ha ez a gomb kék, az azt jelenti, hogy erre a napra lett beállítva már zene.
