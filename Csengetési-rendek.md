@@ -5,13 +5,19 @@ A *Törlés* gombra kattintva töröljük az adott csengetési rendet. Ha voltak
 
 A *Csengetési rend hozzáadása* gombra kattintva egy név megadása után szerkeszthetjük a csengetési rendet.
 ## Csengetési rend szerkesztése
-Két eseményt adhatunk hozzá egy csengetési rendhez:
+Négy eseményt adhatunk hozzá egy csengetési rendhez:
 - tanórát,
-- csengetést.
+- csengetést,
+- fizikai csengetést,
+- zenei blokkot.
 
 Ha a tanóra lehetőséget választjuk, akkor a tanóra kezdetét és végét megadva hozzá is adtuk a csengetési rendhez az eseményt. A rendszer a beállítások alapján (ezeket a *Beállítások* oldalon szerkeszthetjük) meghatározza, hogy mikor milyen hangot kell bejátszani. Ha adtunk meg figyelmeztető csengetési időt a beállításokban (például egy csengetés az óra vége előtt 5 perccel), akkor azt a rendszer automatikusan betölti.
 
 Ha a csengetés lehetőséget választjuk, akkor meg kell adni, hogy mikor és mit kell bejátszani. A legördülő menüben a feltöltött csengőhangok jelennek meg. Új csengőhang feltöltésére a *Fájlok* oldalon van lehetőség. **Csak a csengőhang típusú fájlok jelennek meg a legördülő menüben!**
+
+Ha a fizikai csengetést választjuk, akkor lehetőségünk van hozzáadni egy fizikai csengetési dallamot, amit adott időben lejátszik a rendszer. (Fizikai csengetés alatt a hagyományos iskolai csengő kongatása értendő.) Ilyen dallamokat a *Csengetési dallamok* menüpont alatt hozhatunk létre.
+
+Ha a zenei blokkot választjuk, akkor megadhatunk egy időintervallumot, amikorra lehetőség van a zenék lejátszására. Zenéket kiválasztani az adott napra az adott időintervallumhoz a *Napok* oldalon, az adott nap sorában lévő *Zene beállítása* gombra kattintva tudunk. Ha a megadott zenék hosszabbak, mint az időkeret, akkor a blokk vége előtt a rendszer automatikusan lekeveri a zenéket. A lekeverési időt a beállításokban módosíthatjuk. (A lekeverési idő alatt az az idő értendő, ami alatt a zene folyamatosan a csendig halkul.)
 # Napok
 Ahhoz, hogy egy csengetési rendet egy adott napon játszunk be, hozzá kell rendelni egy vagy több naphoz.
 
