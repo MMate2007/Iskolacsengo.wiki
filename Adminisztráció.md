@@ -9,7 +9,8 @@ Leállításkor, ha Raspberry Pi-t használunk, villog egy zöld LED, ha ez befe
 
 # Csengetés letiltása és csengetési renden kívüli bejátszások letiltása
 Ezekkel a gombokkal ideiglenesen letilthatjuk a csengetéseket és a csengetési rendeken kívüli bejátszásokat. Nem törlődnek az adatbázisból az események, csak nem kerülnek végrehajtásra.
-Ha csengetés, vagy bejátszás közben nyomjuk meg az adott gombot, akkor az esemény leáll.
+A *Csengetés letiltása* gombbal letilthatjuk mind a dallamcsengetést, mind a fizikai csengetést.
+Ha csengetés, vagy bejátszás közben nyomjuk meg az adott gombot, akkor az esemény leáll, kivétel a fizikai csengetés.
 Ha újra végre szeretnénk hajtani az adott eseményt, és még az esemény percében vagyunk, akkor az engedélyezés után az *Újratöltés* gombbal újra végrehajtathatjuk az eseményt.
 
 # Bemondás
